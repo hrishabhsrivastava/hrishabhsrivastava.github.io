@@ -1,5 +1,5 @@
 body {
-  max-width: 720px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 48px 24px;
   background: #fbfaf7;
@@ -19,4 +19,32 @@ a {
 
 a:hover {
   color: #b4581a;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero img {
+    max-width: 200px;
+  }
 }
