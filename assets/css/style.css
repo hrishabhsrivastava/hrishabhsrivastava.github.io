@@ -224,3 +224,21 @@ p a, li a {
     gap: 16px;
   }
 }
+
+.menu {
+  align-items: center;
+}
+
+/* Buttons: the CV link in the menu and "Download PDF" */
+.button, .menu .button {
+  padding: 4px 14px;
+  border: 1px solid #8c1d40;
+  border-radius: 6px;
+  color: #8c1d40;
+}
+
+.button:hover, .menu .button:hover {
+  background: #8c1d40;
+  color: white;
+  text-decoration: none;
+}

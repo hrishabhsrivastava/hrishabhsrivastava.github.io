@@ -1,0 +1,39 @@
+/* The CV page */
+
+h2 {
+  margin: 48px 0 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e3dfd5;
+}
+
+/* One entry: the title on the left, the date or link on the right */
+h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px 32px;
+  margin: 24px 0 0;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+h3 span {
+  flex: none;
+  color: #5d626c;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+h3 + p {
+  margin: 4px 0 0;
+  color: #5d626c;
+}
+
+ul {
+  margin: 12px 0 0;
+}
+
+@media (max-width: 600px) {
+  h3 {
+    flex-direction: column;
+  }
+}
