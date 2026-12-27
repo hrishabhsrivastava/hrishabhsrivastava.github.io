@@ -6,6 +6,7 @@
   --grey: #5d626c;
   --line: #e3dfd5;
   --accent: #8c1d40;
+  --sky: #927738;
 }
 
 /* The site's colours: dark */
@@ -16,7 +17,8 @@
   --text: #e6e3db;
   --grey: #a3abb8;
   --line: #2f3948;
-  --accent: #f2a0b5;
+  --accent: #ff8fb5;
+  --sky: #b4cdff;
 }
 
 /* The button that switches between them */
@@ -35,11 +37,7 @@
   color: var(--accent);
 }
 
-/* Photos of the sky at the sides, only on wide screens */
-.sky-credit {
-  display: none;
-}
-
+/* The night sky at the sides, only on wide screens */
 @media (min-width: 1240px) {
   body::before, body::after {
     content: "";
@@ -48,27 +46,16 @@
     top: 0;
     bottom: 0;
     left: 0;
-    width: calc(50vw - 520px);
-    background: url("/assets/images/smacs-0723.webp") center / cover;
-    filter: brightness(0.85);
+    width: calc(50vw - 496px);
+    background: var(--sky);
+    mask: url("/assets/images/sky-left.svg") center no-repeat;
+    /* As tall as the screen, but never wider than the empty side */
+    mask-size: auto min(100vh, calc((50vw - 496px) * 5.6));
   }
 
   body::after {
     left: auto;
     right: 0;
-    background-image: url("/assets/images/abell-370.webp");
-  }
-
-  /* In dark mode, the photos fade into the page */
-  [data-theme="dark"] body::before {
-    mask-image: linear-gradient(to right, black 45%, transparent);
-  }
-
-  [data-theme="dark"] body::after {
-    mask-image: linear-gradient(to left, black 45%, transparent);
-  }
-
-  .sky-credit {
-    display: block;
+    mask-image: url("/assets/images/sky-right.svg");
   }
 }
