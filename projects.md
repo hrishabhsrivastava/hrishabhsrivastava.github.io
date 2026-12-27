@@ -6,4 +6,6 @@ permalink: /projects/
 
 # Projects
 
-Coming soon
+## [Budget Tracker](/projects/budget-tracker/)
+
+A private budgeting app for your phone that shows what you've spent, earned and have left each month.
