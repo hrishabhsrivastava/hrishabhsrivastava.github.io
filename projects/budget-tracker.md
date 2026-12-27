@@ -12,6 +12,17 @@ A private budgeting app for your phone that shows what you've spent, earned and 
 
 Budget Tracker is a free app for logging what you spend and earn in a few taps. It shows how much is left this month, where your money went, and who owes whom after shared bills. Your budget is encrypted on your device with a passphrase only you know, so nobody else can read your entries, including me. It's for anyone who wants a simple, private way to keep an eye on their money. I built it to track my own spending, because other budgeting apps didn't do what I wanted, to learn how apps are made, and so friends and family could use it too.
 
+## Screenshots
+
+These screenshots use sample data.
+
+<div class="screens">
+  <figure>
+    <img src="/assets/images/budget-tracker/month.webp" alt="Home screen showing what is left to spend this month">
+    <figcaption>Your month at a glance</figcaption>
+  </figure>
+</div>
+
 ## Main features
 
 - **Quick entries and a clear monthly view.** Add an amount, a currency, whether you spent or earned it, and a category. The date, time and time zone are saved for you. Each month shows what you earned, what you spent and what's left, with a spending pie chart, optional limits per category and a six-month trend. Set your monthly salary once and it counts every month.
