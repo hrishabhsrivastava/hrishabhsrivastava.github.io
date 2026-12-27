@@ -88,3 +88,34 @@ a:hover {
   font-size: 14px;
   font-weight: 600;
 }
+
+.menu, .footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.menu {
+  margin-bottom: 48px;
+}
+
+.menu a {
+  color: #22262e;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #b4581a;
+}
+
+.menu .name {
+  margin-right: auto;
+  font-family: Georgia, serif;
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid #e3dfd5;
+}
