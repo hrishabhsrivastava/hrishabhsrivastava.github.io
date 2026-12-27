@@ -30,4 +30,4 @@ Choose a linked course to see what my students said, or see [all my student feed
 - **[ASTR 311: Exploring the Universe](/academics/teaching/astr-311/)**, a 3-credit course covering stars and stellar evolution, pulsars, black holes, galaxies, quasars, dark matter, cosmology, and the origin and evolution of the Universe.
 
 ### Three Minute Thesis {#three-minute-thesis}
-I participated in the Three Minute Thesis competition and qualified for the finals. The goal of the competition was to explain our research to a general audience in simple terms within three minutes. [Watch my video by the UBC Graduate and Postdoctoral Studies](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses)
+I participated in the Three Minute Thesis competition and qualified for the finals. The goal of the competition was to explain our research to a general audience in simple terms within three minutes. [Watch my video by the UBC Graduate and Postdoctoral Studies](https://youtu.be/vHnjO41yNtQ)
