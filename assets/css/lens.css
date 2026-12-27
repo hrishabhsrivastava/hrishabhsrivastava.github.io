@@ -1,0 +1,131 @@
+/* The lens: explore the site through a gravitational lens */
+
+body {
+  overflow-x: clip;
+}
+
+/* A dark band across the whole screen */
+.lens {
+  width: 100vw;
+  margin: 64px 0 64px calc(50% - 50vw);
+  background: #0d1a2b;
+  color: white;
+}
+
+/* A tall section: scrolling through it turns the ring */
+.lens.moving {
+  height: 380vh;
+}
+
+/* This part stays still on the screen while you scroll */
+.lens-view {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 36px;
+  align-items: center;
+  max-width: 1008px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.lens.moving .lens-view {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+}
+
+.lens svg {
+  display: block;
+  width: 100%;
+  max-height: 88vh;
+}
+
+.lens h2 {
+  margin: 0 0 18px;
+  font-size: 30px;
+}
+
+.lens-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lens-list a {
+  display: block;
+  padding: 9px 0 9px 18px;
+  border-left: 3px solid #2c4666;
+  color: #b9c6d6;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.lens-list span {
+  display: block;
+  font-family: system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.lens-list a.on {
+  border-color: #f0a35e;
+  color: white;
+}
+
+/* The buildings */
+.building { cursor: pointer; }
+.building .f { fill: #1b3350; stroke: #8fc1f0; stroke-width: 2; stroke-linejoin: round; }
+.building .l { fill: none; stroke: #8fc1f0; stroke-width: 2; stroke-linecap: round; }
+.building .g { fill: #46678c; }
+.building .arc { fill: #8fc1f0; }
+.building * { transition: fill 0.3s, stroke 0.3s; }
+
+/* The building at the top lights up */
+.building.on .f, .building.on .l { stroke: #ffd9ae; }
+.building.on .g { fill: #ffc36b; }
+.building.on .arc { fill: #f0a35e; }
+
+@media (max-width: 760px) {
+  .lens-view {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    align-content: center;
+  }
+
+  .lens svg {
+    max-height: 46vh;
+  }
+
+  .lens h2 {
+    margin-bottom: 8px;
+    font-size: 22px;
+  }
+
+  .lens-list a {
+    padding: 5px 0 5px 14px;
+    font-size: 18px;
+  }
+
+  .lens-list span {
+    display: none;
+  }
+}
+
+/* Phones held sideways */
+@media (max-height: 500px) {
+  .lens-view {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lens-list a {
+    padding: 2px 0 2px 14px;
+    font-size: 17px;
+  }
+
+  .lens-list span {
+    display: none;
+  }
+}
