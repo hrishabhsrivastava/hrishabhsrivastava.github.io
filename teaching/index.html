@@ -1,0 +1,51 @@
+---
+layout: default
+title: Student feedback
+permalink: /academics/teaching/
+---
+{% assign data = site.data.teaching %}
+<link rel="stylesheet" href="/assets/css/teaching.css">
+
+<p class="crumbs"><a href="/academics/">Academics</a></p>
+<h1>Student feedback</h1>
+<p class="lead">At the end of each term, UBC asks students about their teaching assistants. These are my results, term by term. Choose a course to see every question and comment.</p>
+
+<h2>My teaching journey</h2>
+<p class="meta">Share of answers that were “agree” or “strongly agree”, across all five questions</p>
+<ol class="journey">
+  {% for term in data.terms %}
+  <li>
+    <h3>{{ term.name }}{% if term.dates != "" %} <small>{{ term.dates }}</small>{% endif %}</h3>
+    {% for course in data.courses %}{% assign t = course.terms | where: "id", term.id | first %}{% if t %}
+    {% assign fav = 0 %}{% assign n = 0 %}
+    {% for a in t.answers %}{% assign fav = fav | plus: a[3] | plus: a[4] %}{% assign n = n | plus: a[0] | plus: a[1] | plus: a[2] | plus: a[3] | plus: a[4] %}{% endfor %}
+    {% assign pct = fav | times: 100.0 | divided_by: n | round %}
+    <a class="stop" href="/academics/teaching/{{ course.slug }}/#{{ term.id | downcase }}">
+      <span class="code">{{ course.code }}</span>
+      <span class="track"><span class="fill" style="width:{{ pct }}%"></span></span>
+      <span class="pct">{{ pct }}%</span>
+      <span class="who">{{ t.responses }} of {{ t.students }} students responded</span>
+    </a>
+    {% endif %}{% endfor %}
+  </li>
+  {% endfor %}
+</ol>
+
+<h2>Courses I was a TA for more than once</h2>
+<div class="again">
+  {% for course in data.courses %}{% if course.terms.size > 1 %}
+  <a class="pair" href="/academics/teaching/{{ course.slug }}/">
+    <span class="code">{{ course.code }}</span>
+    <span class="steps">
+    {% for t in course.terms %}{% assign term = data.terms | where: "id", t.id | first %}
+    {% assign fav = 0 %}{% assign n = 0 %}
+    {% for a in t.answers %}{% assign fav = fav | plus: a[3] | plus: a[4] %}{% assign n = n | plus: a[0] | plus: a[1] | plus: a[2] | plus: a[3] | plus: a[4] %}{% endfor %}
+    {% unless forloop.first %}<span class="to" aria-label="then">→</span>{% endunless %}
+    <span class="step"><b>{{ fav | times: 100.0 | divided_by: n | round }}%</b><small>{{ term.dates }}</small></span>
+    {% endfor %}
+    </span>
+  </a>
+  {% endif %}{% endfor %}
+</div>
+
+<p class="note">Source: UBC Student Experience of Instruction reports. Where I was the TA for several sections of a course in one term, their answers are added together. “Not applicable” answers are left out, as they are in UBC’s own percentages. The original reports are linked on each course page.</p>

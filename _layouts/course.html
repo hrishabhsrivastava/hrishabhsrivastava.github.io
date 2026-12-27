@@ -1,0 +1,66 @@
+---
+layout: default
+---
+{% comment %} One page per course. The numbers and comments come from _data/teaching.yml {% endcomment %}
+{% assign data = site.data.teaching %}
+{% assign course = data.courses | where: "code", page.course | first %}
+<link rel="stylesheet" href="/assets/css/teaching.css">
+
+<p class="crumbs"><a href="/academics/">Academics</a> / <a href="/academics/teaching/">Student feedback</a></p>
+<h1>{{ course.code }}</h1>
+<p class="lead">{{ course.title }}</p>
+
+<ul class="key" aria-label="Colour key">
+  <li><span class="sw a5"></span>Strongly agree</li>
+  <li><span class="sw a4"></span>Agree</li>
+  <li><span class="sw a3"></span>Neutral</li>
+  <li><span class="sw a2"></span>Disagree</li>
+  <li><span class="sw a1"></span>Strongly disagree</li>
+</ul>
+
+{% for t in course.terms %}
+{% assign term = data.terms | where: "id", t.id | first %}
+<section class="term" id="{{ t.id | downcase }}">
+  <h2>{{ term.name }}</h2>
+  <p class="meta">{% if term.dates != "" %}{{ term.dates }} · {% endif %}{{ t.responses }} of {{ t.students }} students responded{% if t.reports.size > 1 %} · {{ t.reports.size }} sections combined{% endif %}</p>
+
+  <div class="bars">
+    <p class="bars-head"><span>The teaching assistant was…</span><span>Agreed</span></p>
+    {% for a in t.answers %}
+    {% assign n = a[0] | plus: a[1] | plus: a[2] | plus: a[3] | plus: a[4] %}
+    {% assign fav = a[3] | plus: a[4] | times: 100.0 | divided_by: n | round %}
+    <div class="row">
+      <span class="q">{{ data.questions[forloop.index0] }}</span>
+      <div class="bar" role="img" aria-label="{{ fav }}% agreed or strongly agreed">
+        {% if a[4] > 0 %}<span class="a5" style="flex-grow:{{ a[4] }}" data-tip="Strongly agree: {{ a[4] }} of {{ n }}"></span>{% endif %}
+        {% if a[3] > 0 %}<span class="a4" style="flex-grow:{{ a[3] }}" data-tip="Agree: {{ a[3] }} of {{ n }}"></span>{% endif %}
+        {% if a[2] > 0 %}<span class="a3" style="flex-grow:{{ a[2] }}" data-tip="Neutral: {{ a[2] }} of {{ n }}"></span>{% endif %}
+        {% if a[1] > 0 %}<span class="a2" style="flex-grow:{{ a[1] }}" data-tip="Disagree: {{ a[1] }} of {{ n }}"></span>{% endif %}
+        {% if a[0] > 0 %}<span class="a1" style="flex-grow:{{ a[0] }}" data-tip="Strongly disagree: {{ a[0] }} of {{ n }}"></span>{% endif %}
+      </div>
+      <span class="pct">{{ fav }}%</span>
+    </div>
+    {% endfor %}
+  </div>
+
+  <details>
+    <summary>See the exact numbers</summary>
+    <div class="scroll"><table>
+      <tr><th>Question</th><th>Strongly disagree</th><th>Disagree</th><th>Neutral</th><th>Agree</th><th>Strongly agree</th></tr>
+      {% for a in t.answers %}<tr><td>{{ data.questions[forloop.index0] }}</td>{% for v in a %}<td>{{ v }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </table></div>
+  </details>
+
+  {% if t.comments.size > 0 %}
+  <h3>What students wrote</h3>
+  <div class="quotes">
+    {% for c in t.comments %}<blockquote>{{ c | escape }}</blockquote>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <p class="reports">Original UBC report{% if t.reports.size > 1 %}s{% endif %} (PDF):
+    {% for r in t.reports %}<a href="/assets/teaching/{{ r.file }}">Section {{ r.section }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+</section>
+{% endfor %}

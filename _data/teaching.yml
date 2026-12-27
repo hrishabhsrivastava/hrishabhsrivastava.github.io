@@ -1,0 +1,205 @@
+# Results from my UBC Student Experience of Instruction (SEI) reports.
+# "answers" has one line per question, in the order of "questions" below. Each line counts:
+# [strongly disagree, disagree, neutral, agree, strongly agree]
+# Sections of the same course in the same term are added together.
+
+questions:
+  - Well prepared
+  - Helpful
+  - Considerate of students
+  - Easily understood
+  - An effective instructor
+
+terms:
+  - id: 2024W1
+    name: "Winter Term 1, 2024–25"
+    dates: "Sep–Dec 2024"
+  - id: 2024W2
+    name: "Winter Term 2, 2024–25"
+    dates: "Jan–Apr 2025"
+  - id: 2025S
+    name: "Summer 2025"
+    dates: ""
+  - id: 2025W1
+    name: "Winter Term 1, 2025–26"
+    dates: "Sep–Dec 2025"
+  - id: 2025W2
+    name: "Winter Term 2, 2025–26"
+    dates: "Jan–Apr 2026"
+  - id: 2026S
+    name: "Summer 2026"
+    dates: ""
+
+courses:
+  - code: PHYS 157
+    slug: phys-157
+    title: "Introductory Physics for Engineers I"
+    terms:
+      - id: 2024W1
+        students: 167
+        responses: 31
+        answers:
+          - [0, 1, 1, 12, 15]
+          - [0, 1, 2, 13, 13]
+          - [0, 0, 3, 12, 14]
+          - [0, 1, 3, 10, 15]
+          - [0, 1, 1, 15, 12]
+        comments:
+          - "The TA was very friendly and always willing to help walk students through problems."
+          - "He was very helpful."
+          - "When I didn’t know what to do and felt incredibly stupid and lost, I never felt scared to ask his TA for help. He is so kind and considerate."
+          - "The course is great."
+          - "Teach students several methods to solve the questions."
+          - "Hrishabh's did a great job in TA job and helped students a lot."
+          - "I barely had any interaction with the TAs, preferring to solve questions on my own (this was not due to anything related to TAs, just personal preference)."
+          - "Very good at explaining"
+        reports:
+          - section: "T1A"
+            file: phys-157-2024w1-t1a.pdf
+          - section: "T1G"
+            file: phys-157-2024w1-t1g.pdf
+          - section: "T1J"
+            file: phys-157-2024w1-t1j.pdf
+          - section: "T1P"
+            file: phys-157-2024w1-t1p.pdf
+      - id: 2025W1
+        students: 103
+        responses: 23
+        answers:
+          - [0, 1, 3, 7, 9]
+          - [0, 0, 5, 7, 7]
+          - [0, 0, 2, 10, 8]
+          - [0, 1, 5, 7, 7]
+          - [0, 0, 4, 9, 6]
+        comments:
+          - "Very willing to answer questions and gives detailed explanations. Could be a bit earlier to tutorials (often arrives right as class starts)."
+          - "The explanations to my doubts were easy to understand."
+          - "I was unaware we had TAs in this course."
+          - "If possible, making arrangements for the classroom to be open on time would be helpful."
+          - "He was organized."
+          - "I did not interact with them a lot, but they were generally respectful and organized."
+          - "The TA always encourages us to ask any questions we have. He is always prepared for class, helping to clarify all of our confusion on the tutorial topics effectively with patience and understanding."
+          - "His explanations were really helpful and quick, very nice and effective way to clear up doubts!"
+          - "Very helpful answering questions."
+          - "You had very comprehensive answers to questions that were often confusing but I appreciate you being able to answer our questions and working hard to make sure we understood the concepts."
+          - "Super passionate TA, lowkey explained waves concepts better than my prof did, genuienly super helpful and I wish I talked with him more about physics throughout the term"
+        reports:
+          - section: "T1L"
+            file: phys-157-2025w1-t1l.pdf
+          - section: "TC1"
+            file: phys-157-2025w1-tc1.pdf
+  - code: PHYS 108
+    slug: phys-108
+    title: "Enriched Physics II"
+    terms:
+      - id: 2024W2
+        students: 32
+        responses: 7
+        answers:
+          - [0, 0, 2, 1, 4]
+          - [0, 1, 0, 2, 4]
+          - [0, 0, 2, 2, 3]
+          - [0, 1, 1, 3, 2]
+          - [0, 1, 1, 0, 5]
+        comments:
+          - "Hrishabh seemed to be happy to be teaching physics, however, he lacks some of the skills needed to be effective in guiding students to a deeper level of understanding. At times, this made group discussions during tutorials a bit awkward and uncomfortable."
+          - "You were a good teacher, I wished you held tutorial sessions cuz I need it"
+        reports:
+          - section: "T2C"
+            file: phys-108-2024w2-t2c.pdf
+      - id: 2025W2
+        students: 100
+        responses: 14
+        answers:
+          - [0, 0, 1, 4, 3]
+          - [0, 0, 1, 3, 4]
+          - [0, 0, 1, 4, 3]
+          - [0, 0, 1, 4, 3]
+          - [0, 0, 1, 3, 4]
+        comments:
+          - "I appreciated how he tried to make tutorials engaging, even when few students were willing to explain their iClicker answers out loud. He was also very helpful in guiding us through the tutorial questions."
+          - "Nice person"
+          - "I rarely interacted with this TA."
+        reports:
+          - section: "201"
+            file: phys-108-2025w2-201.pdf
+  - code: ASTR 311
+    slug: astr-311
+    title: "Exploring the Universe: Stars and Galaxies"
+    terms:
+      - id: 2025S
+        students: 90
+        responses: 7
+        answers:
+          - [0, 0, 2, 2, 3]
+          - [0, 0, 4, 1, 2]
+          - [0, 0, 3, 1, 3]
+          - [0, 0, 4, 1, 2]
+          - [0, 0, 3, 2, 2]
+        comments:
+          - "very good"
+          - "I never heard from or spoke to this TA the entire term"
+        reports:
+          - section: "98A"
+            file: astr-311-2025s-98a.pdf
+  - code: PHYS 131
+    slug: phys-131
+    title: "Energy and Waves"
+    terms:
+      - id: 2025W1
+        students: 52
+        responses: 7
+        answers:
+          - [0, 0, 0, 3, 3]
+          - [0, 0, 0, 2, 4]
+          - [0, 0, 0, 3, 3]
+          - [0, 1, 0, 2, 3]
+          - [0, 0, 0, 2, 4]
+        comments:
+          - "Very considerate with every question that I asked and explained very well of how to set up a question and what the important details are for physics."
+          - "a bit difficult to understand but very enthusiastic and often approached students to help throughout the tutorial"
+          - "Clear explanations and it's obvious he's passionate about teaching and presenting topics in an engaging way. Thank you Hrishabh"
+          - "always very prepared and passionate about physics, and even willing to help with physics questions from content outside of the tutorial"
+          - "Good"
+        reports:
+          - section: "TH1"
+            file: phys-131-2025w1-th1.pdf
+      - id: 2025W2
+        students: 53
+        responses: 11
+        answers:
+          - [0, 0, 0, 0, 11]
+          - [0, 0, 0, 1, 9]
+          - [0, 0, 0, 0, 11]
+          - [0, 0, 0, 1, 10]
+          - [0, 0, 0, 1, 10]
+        comments:
+          - "You were very good at explaining the concepts at the beginning of the tutorial, and whenever anyone in my group had a question you would always explain it very well and made sure we understood the concepts. One thing I would recommend is possibly spending less time with each groups questions when there are many groups that are stuck. There were a few weeks were we had to wait a while to get a question answered. Overall you were an amazing TA."
+          - "Great instructor always considerate and helpful"
+          - "I loved his enthusiasm for physics and he was very helpful when it came to helping us with questions."
+          - "Super nice and always ready to help students and answer questions. Reviews content at the beginning of class, ensuring that we have an understanding of what we're doing, sometimes goes over questions from last class. Really good at giving hints as what to do in problems that we are having trouble with. Offers to look at our work without us asking."
+          - "This TA was very helpful and explained things in a way that was very easy to understand."
+          - "Very clear in explanations very helpful throughout! Thank you"
+          - "He was very enthusiastic to help out and was always very present to answer questions, but sometimes when we made mistakes and needed help with some of the concepts, the explanations we got were less direct, still helpful, but sometimes left me with another question to ask."
+          - "Your explanations helped me clarify a lot of concepts from lecture that I wasn't sure about! Also really friendly and I wasn't afraid to ask questions. A suggestion to improve the course is to add a bit more space on the tutorial worksheet to write our answers."
+        reports:
+          - section: "T2G"
+            file: phys-131-2025w2-t2g.pdf
+  - code: PHYS 100
+    slug: phys-100
+    title: "Introductory Physics"
+    terms:
+      - id: 2026S
+        students: 139
+        responses: 7
+        answers:
+          - [0, 0, 2, 1, 3]
+          - [0, 0, 2, 1, 3]
+          - [0, 0, 2, 1, 3]
+          - [0, 0, 2, 1, 3]
+          - [0, 0, 2, 1, 3]
+        comments:
+          - "Knowledgeable"
+        reports:
+          - section: "981"
+            file: phys-100-2026s-981.pdf

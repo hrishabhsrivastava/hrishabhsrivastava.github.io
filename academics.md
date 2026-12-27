@@ -20,12 +20,14 @@ I started my MSc in Astronomy at UBC in September 2024, under the supervision of
 - **PHYS 571: Physical Cosmology** - Jan'26-Apr'26 by [Prof. Kris Sigurdson](https://en.wikipedia.org/wiki/Kris_Sigurdson)
 
 ### Teaching Assistantship
-- **PHYS 157: Introductory Physics for Engineers I**, a 3-credit first-year course covering heat, thermodynamics, oscillations, waves, and sound.
+Choose a linked course to see what my students said, or see [all my student feedback, term by term](/academics/teaching/).
+
+- **[PHYS 157: Introductory Physics for Engineers I](/academics/teaching/phys-157/)**, a 3-credit first-year course covering heat, thermodynamics, oscillations, waves, and sound.
 - **PHYS 158: Introductory Physics for Engineers II**, a 3-credit first-year engineering course covering electricity and magnetism, DC and AC circuits, and optics.
-- **PHYS 131: Energy and Waves**, a 3-credit first-year physics lecture course covering fluid dynamics, simple harmonic motion, waves and optics.
-- **PHYS 108: Enriched Physics II**, a 3-credit first-year honours/enriched course covering electricity and magnetism.
-- **PHYS 100: Introductory Physics**, a 3-credit preparatory course designed for students entering university without BC High School Physics 12 (or equivalent) covering Kinematics, forces, energy, momentum, vectors and graphing, thermal energy, heat transfer and Earth's energy balance.
-- **ASTR 311: Exploring the Universe**, a 3-credit course covering stars and stellar evolution, pulsars, black holes, galaxies, quasars, dark matter, cosmology, and the origin and evolution of the Universe.
-- 
+- **[PHYS 131: Energy and Waves](/academics/teaching/phys-131/)**, a 3-credit first-year physics lecture course covering fluid dynamics, simple harmonic motion, waves and optics.
+- **[PHYS 108: Enriched Physics II](/academics/teaching/phys-108/)**, a 3-credit first-year honours/enriched course covering electricity and magnetism.
+- **[PHYS 100: Introductory Physics](/academics/teaching/phys-100/)**, a 3-credit preparatory course designed for students entering university without BC High School Physics 12 (or equivalent) covering Kinematics, forces, energy, momentum, vectors and graphing, thermal energy, heat transfer and Earth's energy balance.
+- **[ASTR 311: Exploring the Universe](/academics/teaching/astr-311/)**, a 3-credit course covering stars and stellar evolution, pulsars, black holes, galaxies, quasars, dark matter, cosmology, and the origin and evolution of the Universe.
+
 ### Three Minute Thesis {#three-minute-thesis}
 I participated in the Three Minute Thesis competition and qualified for the finals. The goal of the competition was to explain our research to a general audience in simple terms within three minutes. [Watch my video by the UBC Graduate and Postdoctoral Studies](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses)
