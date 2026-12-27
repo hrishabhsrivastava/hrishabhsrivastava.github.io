@@ -6,4 +6,26 @@ permalink: /academics/
 
 # Academics
 
-Coming soon
+## Master of Science in Astronomy
+
+I started my MSc in Astronomy at UBC in September 2024, under the supervision of [Prof. Douglas Scott](https://phas.ubc.ca/users/douglas-scott). It involved a thesis and courses over two years. I also TA'd several courses over this period.
+
+### Courses
+
+- **PHYS 504: Special Relativity and Classical Electromagnetism** - Sep'24-Nov'24 by [Prof. Kristin Schleich](https://phas.ubc.ca/kristin-schleich)
+- **PHYS 509: Theory of Measurement** -  Sep'24-Nov'24 by [Prof. Gary Hinshaw](https://en.wikipedia.org/wiki/Gary_Hinshaw)
+- **[CPSC 550: Machine Learning II](https://www.cs.ubc.ca/~dsuth/440/24w2/)** - Jan'25-Apr'25 by [Prof. Danica Sutherland](https://www.cs.ubc.ca/~dsuth/)
+- **ASTR 505: Galactic Astronomy** - Jan'25-Apr'25 by [Prof. Allison Man](https://phas.ubc.ca/users/allison-man)
+- **ASTR 514: Observational Astronomy** - Sep'24-Nov'25 by [Prof. Ingrid Stairs](https://en.wikipedia.org/wiki/Ingrid_Stairs)
+- **PHYS 571: Physical Cosmology** - Jan'26-Apr'26 by [Prof. Kris Sigurdson](https://en.wikipedia.org/wiki/Kris_Sigurdson)
+
+### Teaching Assistantship
+- **PHYS 157: Introductory Physics for Engineers I**, a 3-credit first-year course covering heat, thermodynamics, oscillations, waves, and sound.
+- **PHYS 158: Introductory Physics for Engineers II**, a 3-credit first-year engineering course covering electricity and magnetism, DC and AC circuits, and optics.
+- **PHYS 131: Energy and Waves**, a 3-credit first-year physics lecture course covering fluid dynamics, simple harmonic motion, waves and optics.
+- **PHYS 108: Enriched Physics II**, a 3-credit first-year honours/enriched course covering electricity and magnetism.
+- **PHYS 100: Introductory Physics**, a 3-credit preparatory course designed for students entering university without BC High School Physics 12 (or equivalent) covering Kinematics, forces, energy, momentum, vectors and graphing, thermal energy, heat transfer and Earth's energy balance.
+- **ASTR 311: Exploring the Universe**, a 3-credit course covering stars and stellar evolution, pulsars, black holes, galaxies, quasars, dark matter, cosmology, and the origin and evolution of the Universe.
+- 
+### Three Minute Thesis {#three-minute-thesis}
+I participated in the Three Minute Thesis competition and qualified for the finals. The goal of the competition was to explain our research to a general audience in simple terms within three minutes. [Watch my video by the UBC Graduate and Postdoctoral Studies](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses)
