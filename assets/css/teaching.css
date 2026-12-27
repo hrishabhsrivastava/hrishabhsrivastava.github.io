@@ -237,3 +237,15 @@ blockquote {
   .row { grid-template-columns: 1fr 48px; gap: 4px 12px; }
   .row .q { grid-column: 1 / -1; }
 }
+
+.code, summary, .stop:hover .code, .pair:hover .code {
+  color: #8c1d40;
+}
+
+.pair:hover {
+  border-color: #8c1d40;
+}
+
+.stop {
+  font-weight: normal;
+}

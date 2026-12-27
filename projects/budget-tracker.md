@@ -21,6 +21,26 @@ These screenshots use sample data.
     <img src="/assets/images/budget-tracker/month.webp" alt="Home screen showing what is left to spend this month">
     <figcaption>Your month at a glance</figcaption>
   </figure>
+  <figure>
+    <img src="/assets/images/budget-tracker/categories.webp" alt="Spending chart with a limit for each category">
+    <figcaption>Where the money went</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/budget-tracker/split.webp" alt="A 90 dollar grocery bill split between three people">
+    <figcaption>Split a bill with friends</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/budget-tracker/people.webp" alt="List of payments a friend still owes">
+    <figcaption>See who owes whom</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/budget-tracker/reminder.webp" alt="Form for repeating a payment every month with a reminder">
+    <figcaption>Set subscription reminders</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/budget-tracker/dark.webp" alt="The home screen in the dark lavender theme">
+    <figcaption>Choose a theme, light or dark</figcaption>
+  </figure>
 </div>
 
 ## Main features
@@ -130,8 +150,6 @@ You don't download a file or use an app store, so you won't see an "unknown app"
 
 - **Use the app:** <https://budget-tracker-740e2.firebaseapp.com/>
 - **Install guide with pictures:** <https://budget-tracker-740e2.firebaseapp.com/install/> ([PDF](https://budget-tracker-740e2.firebaseapp.com/install/budget-tracker-install-guide.pdf))
-- **Source code (repository):** TO DO
-- **Licence:** TO DO
 
 ## Credits
 
