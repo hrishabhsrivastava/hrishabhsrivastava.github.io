@@ -47,16 +47,16 @@
 .stops li {
   position: relative;
   padding-top: 12px;
-  border-top: 3px solid #e3dfd5;
+  border-top: 3px solid var(--line);
 }
 
 .stops .here {
-  border-color: #8c1d40;
+  border-color: var(--accent);
 }
 
 .stops small {
   display: block;
-  color: #5d626c;
+  color: var(--grey);
   font-size: 14px;
 }
 
@@ -75,7 +75,7 @@
 
 .stops p {
   margin: 4px 0 0;
-  color: #5d626c;
+  color: var(--grey);
   font-size: 14px;
   line-height: 1.4;
 }
