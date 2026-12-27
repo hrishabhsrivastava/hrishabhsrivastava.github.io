@@ -119,3 +119,48 @@ a:hover {
   padding-top: 24px;
   border-top: 1px solid #e3dfd5;
 }
+
+.cards img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 14px;
+  border-radius: 4px;
+}
+
+.cards .credit {
+  font-size: 13px;
+}
+
+.screens {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
+.screens figure {
+  margin: 0;
+}
+
+.screens img {
+  display: block;
+  width: 100%;
+  border: 1px solid #e3dfd5;
+  border-radius: 12px;
+}
+
+.screens figcaption {
+  margin-top: 8px;
+  color: #5d626c;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .screens {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
