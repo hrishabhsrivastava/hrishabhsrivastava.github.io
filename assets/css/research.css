@@ -1,0 +1,50 @@
+/* The research overview: one large figure and a short text for each topic */
+
+.topic {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 48px;
+  align-items: center;
+  position: relative;
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Every second topic has its figure on the right */
+.topic:nth-of-type(even) {
+  grid-template-columns: 2fr 3fr;
+}
+
+.topic:nth-of-type(even) img {
+  order: 1;
+}
+
+.topic img {
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.topic h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* Makes the whole topic clickable */
+.topic a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+@media (max-width: 700px) {
+  .topic, .topic:nth-of-type(even) {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 32px 0;
+  }
+
+  .topic:nth-of-type(even) img {
+    order: 0;
+  }
+}
