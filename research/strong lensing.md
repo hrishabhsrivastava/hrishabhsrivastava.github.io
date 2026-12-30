@@ -17,7 +17,14 @@ Gravitational lensing is the bending of light from a distant object as it passes
 
 ## Euclid Data Release 1 {#euclid-dr1}
 
-In November 2026, *Euclid*'s first data release revealed 15,000 new candidate strong lenses. The development of the entire pipeline required 100s of physicists spread across 15 countries; I am a co-author on this work. [Read the UBC Science article](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses).
+I'm a member of *Euclid*'s strong lensing science working group (SL-SWG). In its first data release, comprising ~900 million objects, the SL-SWG team discovered more than 15,000 strong-lens candidates, thereby creating the largest catalogue of lens candidates to date. The entire pipeline consisted of multiple stages: machine learning, citizen science, expert inspection, and modelling. This is summarised in the following set of ECLIPSE papers (*Euclid* Lens Identification Pipeline and Scientific Exploration).
+
+A. Strong lens catalogue overview by N.E.P Lines et. al. ([arXiv:2611.15883](https://arxiv.org/abs/2611.15883))
+B. Discovery pipeline overview by P. Holloway et. al. ([arXiv:2611.15886](https://arxiv.org/abs/2611.15886))
+C. Lens modelling pipeline overview by J.W. Nightingale et. al. ([arXiv:2611.15888](https://arxiv.org/abs/2611.15888))
+D. Photometric Redshifts & Galaxy Census by A. Nersesian et. al. ([arXiv:2611.15877](https://arxiv.org/abs/2611.15877))
+
+I am a co-author on this work. [Read the UBC Science article](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses).
 
 ## Zernike polynomials {#zernikepol}
 
