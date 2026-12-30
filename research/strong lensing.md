@@ -19,19 +19,28 @@ Gravitational lensing is the bending of light from a distant object as it passes
 
 I'm a member of *Euclid*'s strong lensing science working group (SL-SWG). In its first data release, comprising ~900 million objects, the SL-SWG team discovered more than 15,000 strong-lens candidates, thereby creating the largest catalogue of lens candidates to date. The entire pipeline consisted of multiple stages: machine learning, citizen science, expert inspection, and modelling. This is summarised in the following set of ECLIPSE papers (*Euclid* Lens Identification Pipeline and Scientific Exploration).
 
-A. **Strong lens catalogue overview** by N.E.P Lines et. al. ([arXiv:2611.15883](https://arxiv.org/abs/2611.15883))
+A. **Strong lens catalogue overview** by N.E.P Lines et al. ([arXiv:2611.15883](https://arxiv.org/abs/2611.15883))
 
-B. **Discovery pipeline overview** by P. Holloway et. al. ([arXiv:2611.15886](https://arxiv.org/abs/2611.15886))
+B. **Discovery pipeline overview** by P. Holloway et al. ([arXiv:2611.15886](https://arxiv.org/abs/2611.15886))
 
-C. **Lens modelling pipeline overview** by J.W. Nightingale et. al. ([arXiv:2611.15888](https://arxiv.org/abs/2611.15888))
+C. **Lens modelling pipeline overview** by J.W. Nightingale et al. ([arXiv:2611.15888](https://arxiv.org/abs/2611.15888))
 
-D. **Photometric Redshifts & Galaxy Census** by A. Nersesian et. al. ([arXiv:2611.15877](https://arxiv.org/abs/2611.15877))
+D. **Photometric Redshifts & Galaxy Census** by A. Nersesian et al. ([arXiv:2611.15877](https://arxiv.org/abs/2611.15877))
 
 I am a co-author on this work. [Read the UBC Science article](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses).
 
 ## Zernike polynomials {#zernikepol}
 
+Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogonal polynomials. They are defined on a unit circle ($x^2+y^2\leq 1$)and consist of two indices. I'm trying to extract important features from *Euclid* VIS images of strong lenses.
+
+<figure>
+  <img src="/assets/images/research/polynomials.png" alt="Zernike polynomials from p=0 to 5">
+  <figcaption>Zernike polynomials from <em>p</em>=0 to <em>p</em>=5.</figcaption>
+</figure>
+
 I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses.
+
+[Read my MSc thesis for more details.](https://dx.doi.org/10.14288/1.0457012)
 
 ## Spectroscopic follow-up of lenses {#follow-up}
 
