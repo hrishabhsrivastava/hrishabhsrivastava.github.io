@@ -36,7 +36,7 @@ In 1998, two teams of astrophysicists, [the Supernova Cosmology Project](https:/
 
 <figure class="figure right">
   <img class="paper" src="/assets/images/research/hubble_tension_plot.png" alt="The Hubble Tension">
-  <figcaption>Probability distribution of H0 depicting Hubble tension.</figcaption>
+  <figcaption>Probability distribution of $H_0$ depicting Hubble tension.</figcaption>
 </figure>
 The Hubble constant refers to the present-day expansion rate of our Universe. The value of the Hubble constant, $H_0$, cannot be measured directly, but is derived from a combination of astronomical observations and model-dependent assumptions. Two major approaches to do the same are using late-time measurements, e.g., supernovae, and early-time measurements, i.e., the CMB. It has consistently been observed that the values of $H_0$ estimated by the two methods do not agree. This is referred to as the Hubble tension and is one of the biggest reasons hinting at a departure from constant dark energy to a time-varying one.
 
@@ -55,4 +55,17 @@ This research tests different dark energy models to verify if the dynamical ones
 | 7CPL | $w(z) = w_0 + w_a \left(\frac{z}{1+z}\right)^7$ | [doi:10.1103/PhysRevD.97.043524](https://doi.org/10.1103/PhysRevD.97.043524) |
 {:.table}
 
-In the above table, $w_0$ and $w_a$ refer to the parameters that are fitted with the data, and $z$ refers to the cosmological redshift defined from 
+In the above table, $w_0$ and $w_a$ refer to the parameters that are fitted with the data, and $z$ refers to the cosmological redshift defined in terms of the scale factor, $a$, as
+
+$$
+1+z = \frac{a_0}{a(t)} 
+$$
+
+Redshift is thus used as an alias for time. It's used more commonly in astronomical calculations because it is a directly observable quantity. It can be inferred from shifts in the spectrum of light from a particular galaxy, etc.
+
+## Bayesian evidence
+Bayes theorem, given by Thomas Bayes, gives a mathematical rule for inverting conditional probabilities, allowing the probability of a cause to be found given its effect. It is widely used to calculate the posterior probability,
+
+$$
+p(\theta \mid D) = \frac{\mathcal{L}(D \mid \theta) \, \pi(\theta)}{\int \mathcal{L}(D \mid \theta) \, \pi(\theta) \, d\theta}
+$$
