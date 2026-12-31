@@ -43,7 +43,7 @@ Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogon
   <img src="/assets/images/research/altieri_lens.jpg" alt="Altieri's lens discovered by Euclid">
   <figcaption>A coloured image of Altieri's lens discovered by <em>Euclid</em>. (Image credit: ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre, T. Li)</figcaption>
 </figure>
-I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose an image into different Zernike polynomials
+I am using [Zernike polynomials](https://en.wikipedia.org/wiki/Zernike_polynomials) to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose an image into different Zernike polynomials
 
 $$
 I = a_0^0 {\rm ZP}_0^0 + a^{-1}_1 {\rm ZP}^{-1}_1 + a^1_1 {\rm ZP}^1_1 + ...
@@ -57,4 +57,4 @@ Some of these $a$s are expected to have higher values than the others, implying 
 
 ## Spectroscopic follow-up of lenses {#follow-up}
 
-I am also following up on discovered strong lens candidates using ground-based telescopes to find their redshifts. I am using the Gemini telescope for the same.
+I am also following up on strong lens candidates discovered by *Euclid*, using ground-based telescopes to determine their redshifts. I've secured time on the Gemini telescopes in the North (Hawaii) and South (Cerro Pachón) to observe lenses in both hemispheres. Redshifts are important for determining the actual distances to the central galaxy and the arcs, thus confirming the candidates and using them to map the dark matter in the lens. The idea is to use GMOS long-slit spectroscopy to find the relevant emission lines. 
