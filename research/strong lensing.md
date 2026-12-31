@@ -40,7 +40,11 @@ Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogon
   <figcaption>Zernike polynomials from <em>p</em>=0 to <em>p</em>=5.</figcaption>
 </figure>
 
-I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose the an image into Some of these features store more information than the non-lenses
+<figure class="figure right">
+  <img src="assets/images/research/altieri_lens.jpg" alt="Altier's lens discovered by Euclid">
+  <figcaption>A coloured image of Altieri's lens discovered by <em>Euclid</em>. (Image credit: ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre, T. Li)</figcaption>
+</figure>
+I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose am image an image into Some of these features store more information than the non-lenses
 
 [Read my MSc thesis for more details.](https://dx.doi.org/10.14288/1.0457012)
 
