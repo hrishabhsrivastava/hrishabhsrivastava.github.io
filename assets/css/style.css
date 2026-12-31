@@ -364,3 +364,29 @@ h2 {
   width: 100%;
   border: 0;
 }
+
+/* Tables */
+.table {
+  width: 100%;
+  margin: 24px 0 40px;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 14px 32px 14px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.table th {
+  border-bottom: 2px solid var(--grey);
+}
+
+/* On phones, a wide table scrolls sideways */
+@media (max-width: 700px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
