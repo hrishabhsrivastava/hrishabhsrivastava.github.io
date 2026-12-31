@@ -2,6 +2,7 @@
 layout: default
 title: Research
 permalink: /research/
+math: true
 ---
 <link rel="stylesheet" href="/assets/css/research.css">
 
