@@ -14,7 +14,7 @@ I search for strong gravitational lenses in *Euclid* images to understand the di
   <img class="paper" src="/assets/images/research/lensing.webp" alt="A double-source plane lens discovered by Euclid">
   <div>
     <h2>Strong gravitational lensing</h2>
-    <p>I'm trying to understand the dark matter distribution of the Universe using strong gravitational lenses discovered by the *Euclid* satellite.</p>
+    <p>I'm trying to understand the dark matter distribution of the Universe using strong gravitational lenses discovered by the <em>Euclid</em> satellite.</p>
     <p><a href="/research/strong-lensing/">Read more</a></p>
   </div>
 </section>
@@ -23,7 +23,7 @@ I search for strong gravitational lenses in *Euclid* images to understand the di
   <img class="paper" src="/assets/images/research/dark-energy.webp" alt="The expansion of the Universe slowing down, then speeding up">
   <div>
     <h2>Dark energy models</h2>
-    <p>I was comparing dynamic dark energy models with the standard $$\Lambda$$CDM using the Type Ia supernovae data.</p>
+    <p>I was comparing dynamic dark energy models with the standard $$\Lambda$$ CDM using the Type Ia supernovae data.</p>
     <p><a href="/research/dark-energy/">Read more</a></p>
   </div>
 </section>
