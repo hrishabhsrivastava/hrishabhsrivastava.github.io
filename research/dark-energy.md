@@ -50,4 +50,4 @@ This research tests different dark energy models to verify if the dynamical ones
 | GCG | $w(z)=-\frac{w_0}{w_0 + (1-w+0)(1+z)^{3(1+w_a)}}$ | [doi:10.1103/PhysRevD.66.043507](https://doi.org/10.1103/PhysRevD.66.043507) |
 | BA | $w(z) = w_0 + w_a\frac{z(1+z)}{1+z^2}$ | [doi:10.1016/j.physletb.2008.08.012](https://doi.org/10.1016/j.physletb.2008.08.012) |
 | JBP | $w(z) = w_0 + w_a\frac{z}{(1+z)^2}$ | [doi:10.1111/j.1745-3933.2005.08577.x](https://doi.org/10.1111/j.1745-3933.2005.08577.x) |
-| 7CPL | $w(z) = $ w_0 + w_a (\frac{z}{1+z})^7$ | [doi:10.1103/PhysRevD.97.043524](https://doi.org/10.1103/PhysRevD.97.043524) |
+| 7CPL | $w(z) = w_0 + w_a (\frac{z}{1+z})^7$ | [doi:10.1103/PhysRevD.97.043524](https://doi.org/10.1103/PhysRevD.97.043524) |
