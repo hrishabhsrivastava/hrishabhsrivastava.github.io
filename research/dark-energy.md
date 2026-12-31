@@ -69,3 +69,11 @@ Bayes theorem, given by Thomas Bayes, gives a mathematical rule for inverting co
 $$
 p(\theta \mid D) = \frac{\mathcal{L}(D \mid \theta) \, \pi(\theta)}{\int \mathcal{L}(D \mid \theta) \, \pi(\theta) \, d\theta}
 $$
+
+- $p(\theta \mid D)$ refers to the probability of a model, given data, also called the posterior,
+- $\mathcal{L}(D \mid \theta)$ refers to the probability of the data, given a particular model, also called the likelihood,
+- $\pi(\theta)$ refers to the probability of the model, also called the prior.
+
+The denominator of Bayes theorem is an extremely important quantity in data analytics. It is called **Bayesian Evidence**. This evidence is used to compare different models. A model with more number of parameters will naturally provide a better fit. However, due to the presence of the prior term, it prioritises a simpler model over a more complex one.
+
+[Read my MTech thesis for more details (PDF).](/assets/Final_DDP_Report.pdf){:target="_blank"}
