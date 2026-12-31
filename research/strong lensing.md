@@ -9,24 +9,24 @@ math: true
 
 # Strong gravitational lensing
 
-Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes strong gravitational lensing. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images.
-
-<figure class="figure">
+<figure class="figure right">
   <img src="/assets/images/research/lensing_real_960.gif" alt="A simulated example of strong gravitational lensing">
   <figcaption>A schematic of strong gravitational lensing showing the formation of an Einstein ring.</figcaption>
 </figure>
+
+Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes strong gravitational lensing. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images.
 
 ## Euclid Data Release 1 {#euclid-dr1}
 
 I'm a member of *Euclid*'s strong lensing science working group (SL-SWG). In its first data release, comprising ~900 million objects, the SL-SWG team discovered more than 15,000 strong-lens candidates, thereby creating the largest catalogue of lens candidates to date. The entire pipeline consisted of multiple stages: machine learning, citizen science, expert inspection, and modelling. This is summarised in the following set of ECLIPSE papers (*Euclid* Lens Identification Pipeline and Scientific Exploration).
 
-A. **Strong lens catalogue overview** by N.E.P Lines et al. ([arXiv:2611.15883](https://arxiv.org/abs/2611.15883))
+**A. Strong lens catalogue overview** by N.E.P Lines et al. ([arXiv:2611.15883](https://arxiv.org/abs/2611.15883))
 
-B. **Discovery pipeline overview** by P. Holloway et al. ([arXiv:2611.15886](https://arxiv.org/abs/2611.15886))
+**B. Discovery pipeline overview** by P. Holloway et al. ([arXiv:2611.15886](https://arxiv.org/abs/2611.15886))
 
-C. **Lens modelling pipeline overview** by J.W. Nightingale et al. ([arXiv:2611.15888](https://arxiv.org/abs/2611.15888))
+**C. Lens modelling pipeline overview** by J.W. Nightingale et al. ([arXiv:2611.15888](https://arxiv.org/abs/2611.15888))
 
-D. **Photometric Redshifts & Galaxy Census** by A. Nersesian et al. ([arXiv:2611.15877](https://arxiv.org/abs/2611.15877))
+**D. Photometric Redshifts & Galaxy Census** by A. Nersesian et al. ([arXiv:2611.15877](https://arxiv.org/abs/2611.15877))
 
 I am a co-author on this work. [Read the UBC Science article](https://science.ubc.ca/news/2026-11/dark-matter-hunting-satellite-reveals-record-number-cosmic-magnifying-glasses).
 
