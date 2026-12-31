@@ -51,7 +51,10 @@ $$
 
 Some of these $a$s are expected to have higher values than the others, implying they store more information than the other moments. Hence, these can be used to discriminate between lenses and non-lenses and by extension, used to identify the former by a few numbers, as opposed to thousands of numbers (the total pixels in an image). The dependence of strong lenses on the $q$-moments can be seen from the following figure:
 
-<iframe src="/assets/images/research/q_moment_picker.html" title="The dependence of Altieri's lens on individual Zernike moments" width="70%" height="500" loading="lazy" style="border: 0"></iframe>
+<figure class="figure">
+  <iframe class="paper" src="/assets/images/research/q_moment_picker.html" title="The dependence of Altieri's lens on individual Zernike moments" height="430" loading="lazy"></iframe>
+  <figcaption>Left: magnitude of each Zernike moment. Right: Altieri's lens rebuilt from the chosen $q$-moments.</figcaption>
+</figure>
 
 [Read my MSc thesis for more information.](https://dx.doi.org/10.14288/1.0457012)
 
