@@ -11,7 +11,7 @@ math: true
 I search for strong gravitational lenses in *Euclid* images to understand the distribution of dark matter in our Universe.
 
 <section class="topic">
-  <img class="paper" src="/assets/images/research/lensing.webp" alt="A double-source plane lens discovered by Euclid">
+  <img src="/assets/images/research/lensing.webp" alt="A double-source plane lens discovered by Euclid">
   <div>
     <h2>Strong gravitational lensing</h2>
     <p>I'm trying to understand the dark matter distribution of the Universe using strong gravitational lenses discovered by the <em>Euclid</em> satellite.</p>
