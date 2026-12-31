@@ -32,4 +32,8 @@ In 1998, two teams of astrophysicists, [the Supernova Cosmology Project](https:/
 
 ## Hubble Tension
 
-The Hubble constant refers to the present-day expansion rate of our Universe. It was
+<figure class="figure right">
+  <img src="/assets/images/research/hubble_tension_plot.png" alt="The Hubble Tension">
+  <figcaption>Probability distribution of H0 depicting Hubble tension.</figcaption>
+</figure>
+The Hubble constant refers to the present-day expansion rate of our Universe. The value of the Hubble constant, $H_0$, cannot be measured directly, but is derived from a combination of astronomical observations and model-dependent assumptions. Two major approaches to do the same are using late-time measurements, e.g., supernovae, and early-time measurements, i.e., the CMB. It has consistently been observed that the values of $H_0$ estimated by the two methods do not agree. This is referred to as the Hubble tension and is one of the biggest reasons hinting at a departure from constant dark energy to a time-varying one.
