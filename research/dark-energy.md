@@ -25,7 +25,11 @@ I worked on this research project for my Integrated MTech degree in Data Science
 </figure>
 In 1998, two teams of astrophysicists, [the Supernova Cosmology Project](https://en.wikipedia.org/wiki/Supernova_Cosmology_Project) and [the High-Z Supernova Search Team](https://en.wikipedia.org/wiki/High-Z_Supernova_Search_Team), carried out measurements on distant supernovae, which showed that the speed of galaxies' recession in relation to the Milky Way increases over time. It showed that the expansion of the Universe isn't just constant, but increasing with time. This accelerated expansion of the Universe needs an agent, coined as **dark energy** by the American theoretical cosmologist, [Michael Turner](https://en.wikipedia.org/wiki/Michael_S._Turner). The simplest candidate for the same was Einstein's discarded brainchild, $\Lambda$. Further observations of the cosmic microwave background (CMB) revealed that our Universe consists of $68\%$ dark energy, $27\%$ another mysterious substance, dark matter, and only $5\%$ visible matter, i.e., the stuff we see. This led to the standard model of cosmology: $\Lambda$CDM, i.e., a Universe consisting primarily of $\Lambda$ and cold dark matter.
 
-<figure class="wide">
+<figure class="figure">
   <img src="/assets/images/research/accelerated expansion.jpg" alt="The expansion history of our Universe">
   <figcaption>The expansion history of our Universe. (Credit: NASA/WMAP Science Team)</figcaption>
 </figure>
+
+## Hubble Tension
+
+The Hubble constant refers to the present-day expansion rate of our Universe. It was
