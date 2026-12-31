@@ -23,7 +23,7 @@ I search for strong gravitational lenses in *Euclid* images to understand the di
   <img class="paper" src="/assets/images/research/dark-energy.webp" alt="The expansion of the Universe slowing down, then speeding up">
   <div>
     <h2>Dark energy models</h2>
-    <p>I was comparing dynamic dark energy models with the standard $$\Lambda$$\CDM using the Type Ia supernovae data.</p>
+    <p>I was comparing dynamic dark energy models with the standard $$\Lambda$$CDM using the Type Ia supernovae data.</p>
     <p><a href="/research/dark-energy/">Read more</a></p>
   </div>
 </section>
