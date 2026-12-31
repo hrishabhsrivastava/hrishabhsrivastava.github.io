@@ -37,3 +37,17 @@ In 1998, two teams of astrophysicists, [the Supernova Cosmology Project](https:/
   <figcaption>Probability distribution of H0 depicting Hubble tension.</figcaption>
 </figure>
 The Hubble constant refers to the present-day expansion rate of our Universe. The value of the Hubble constant, $H_0$, cannot be measured directly, but is derived from a combination of astronomical observations and model-dependent assumptions. Two major approaches to do the same are using late-time measurements, e.g., supernovae, and early-time measurements, i.e., the CMB. It has consistently been observed that the values of $H_0$ estimated by the two methods do not agree. This is referred to as the Hubble tension and is one of the biggest reasons hinting at a departure from constant dark energy to a time-varying one.
+
+## Dark energy models
+
+This research tests different dark energy models to verify if the dynamical ones fit better than the standard model
+
+| **Model** | **Evolution** | **Source** |
+|-----------|---------------|------------|
+| $\Lambda$CDM | $w(z)=-1$ | [doi:10.1086/162425](https://doi.org/10.1086/162425)|
+| $w$CDM | $w(z)=w_0$ | [doi:10.1038/377600a0](https://doi.org/10.1038/377600a0)|
+| CPL | $w(z)=w_0+w_a\frac{z}{1+z}$ | [doi:10.1103/PhysRevLett.90.091301](https://doi.org/10.1103/PhysRevLett.90.091301) |
+| GCG | $w(z)=-\frac{w_0}{w_0 + (1-w+0)(1+z)^{3(1+w_a)}}$ | [doi:10.1103/PhysRevD.66.043507](https://doi.org/10.1103/PhysRevD.66.043507) |
+| BA | $w(z) = w_0 + w_a\frac{z(1+z)}{1+z^2}$ | [doi:10.1016/j.physletb.2008.08.012](https://doi.org/10.1016/j.physletb.2008.08.012) |
+| JBP | $w(z) = w_0 + w_a\frac{z}{(1+z)^2}$ | [doi:10.1111/j.1745-3933.2005.08577.x](https://doi.org/10.1111/j.1745-3933.2005.08577.x) |
+| 7CPL | $w(z) = $ w_0 + w_a (\frac{z}{1+z})^7$ | [doi:10.1103/PhysRevD.97.043524](https://doi.org/10.1103/PhysRevD.97.043524) |
