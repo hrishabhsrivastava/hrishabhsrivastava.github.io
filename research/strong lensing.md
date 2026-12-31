@@ -49,7 +49,7 @@ I = \Sigma_{p=0}^{p_{\rm max}}\Sigma_{q=0}^{q_{\rm max}} a^q_p {\rm ZP}^q_p = a_
 $$
 Some of these $a$s are expected to have higher values than the others, implying they store more information than the other moments. Hence, these can be used to discriminate between lenses and non-lenses and by extension, used to identify the former by a few numbers, as opposed to thousands of numbers (the total pixels in an image). The dependence of strong lenses on the $q$-moments can be seen from the following figure:
 
-<iframe src="/assets/images/research/q_moment_picker.html" title="The dependence of Altieri's lens on individual Zernike moments" width="100%" height="500" loading="lazy" style="border: 0"></iframe>
+<iframe src="/assets/images/research/q_moment_picker.html" title="The dependence of Altieri's lens on individual Zernike moments" width="70%" height="500" loading="lazy" style="border: 0"></iframe>
 
 [Read my MSc thesis for more information.](https://dx.doi.org/10.14288/1.0457012)
 
