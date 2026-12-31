@@ -13,7 +13,7 @@ math: true
   <img src="/assets/images/research/lensing_real_960.gif" alt="A simulated example of strong gravitational lensing">
   <figcaption>A schematic of strong gravitational lensing showing the formation of an Einstein ring.</figcaption>
 </figure>
-Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes strong gravitational lensing. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images. n contrast, weak gravitational lensing occurs when the alignment is less precise. Instead of dramatic arcs, weak lensing only slightly distorts the shapes of background galaxies, a subtle effect that  cannot be seen in individual images and must be detected statistically across large samples.
+Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes **strong gravitational lensing**. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images. Since it requires a direct alignment of three objects: the background source galaxy, the foreground lens galaxy and the observer, this phenomenon is extremely rare to observe. In contrast, weak gravitational lensing occurs when the alignment is less precise. Instead of dramatic arcs, weak lensing only slightly distorts the shapes of background galaxies, a subtle effect that  cannot be seen in individual images and must be detected statistically across large samples.
 
 ## Euclid Data Release 1 {#euclid-dr1}
 
@@ -47,9 +47,11 @@ I am using Zernike polynomials to extract features from *Euclid* VIS images to t
 $$
 I = \Sigma_{p=0}^{p_{\rm max}}\Sigma_{q=0}^{q_{\rm max}} a^q_p {\rm ZP}^q_p = a_0^0 {\rm ZP}_0^0 + a^{-1}_1 {\rm ZP}^{-1}_1 + a^1_1 {\rm ZP}^1_1 + ...
 $$
-. Some of these features store more information than the non-lenses
+Some of these $a$s are expected to have higher values than the others, implying they store more information than the other moments. Hence, these can be used to discriminate between lenses and non-lenses and by extension, used to identify the former by a few numbers, as opposed to thousands of numbers (the total pixels in an image). The dependence of strong lenses on the $q$-moments can be seen from the following figure:
 
-[Read my MSc thesis for more details.](https://dx.doi.org/10.14288/1.0457012)
+<iframe src="/assets/images/research/q_moment_picker.html" title="The dependence of Altieri's lens on individual Zernike moments" width="100%" height="500" loading="lazy" style="border: 0"></iframe>
+
+[Read my MSc thesis for more information.](https://dx.doi.org/10.14288/1.0457012)
 
 ## Spectroscopic follow-up of lenses {#follow-up}
 
