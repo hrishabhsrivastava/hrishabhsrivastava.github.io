@@ -31,7 +31,7 @@ I am a co-author on this work. [Read the UBC Science article](https://science.ub
 
 ## Zernike polynomials {#zernikepol}
 
-Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogonal polynomials. They are defined on a unit circle ($$x^2+y^2\leq 1$$)and consist of two indices *p* and *q*. I'm trying to extract important features from *Euclid* VIS images of strong lenses.
+[Zernike polynomials](https://en.wikipedia.org/wiki/Zernike_polynomials) (ZPs) are a complete set of two-dimensional complex orthogonal polynomials. They are defined on a unit circle ($$x^2+y^2\leq 1$$)and consist of two indices *p* and *q*. I'm trying to extract important features from *Euclid* VIS images of strong lenses.
 
 <figure class="figure">
   <img class="light-only" src="/assets/images/research/polynomials-light.webp" alt="Zernike polynomials from p=0 to p=5">
@@ -43,20 +43,22 @@ Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogon
   <img src="/assets/images/research/altieri_lens.jpg" alt="Altieri's lens discovered by Euclid">
   <figcaption>A coloured image of Altieri's lens discovered by <em>Euclid</em>. (Image credit: ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre, T. Li)</figcaption>
 </figure>
-I am using [Zernike polynomials](https://en.wikipedia.org/wiki/Zernike_polynomials) to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose an image into different Zernike polynomials
+*Euclid* has two cameras: VIS (Visible) and NISP (Near-Infrared Spectrometer and Photometer). VIS has a single filter, while NISP consists of three filters. One can create coloured images using a combination of these multiple filters. However, a grayscale image from one of these filters is sufficient for usual science purposes. Hence, I'm using the VIS image of strong lenses because it has a higher resolution of $0.1^{\prime\prime}$, as compared to $0.3^{\prime\prime}$ of NISP. This ensures the arcs are clearly visible in the images.
+
+I am using these Zernike polynomials to extract features from these images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose an image into different Zernike polynomials
 
 $$
 I = a_0^0 {\rm ZP}_0^0 + a^{-1}_1 {\rm ZP}^{-1}_1 + a^1_1 {\rm ZP}^1_1 + ...
 $$
 
-Some of these $a$s are expected to have higher values than the others, implying they store more information than the other moments. Hence, these can be used to discriminate between lenses and non-lenses and by extension, used to identify the former by a few numbers, as opposed to thousands of numbers (the total pixels in an image). The dependence of strong lenses on the $q$-moments can be seen from the following figure:
+Some of these $a$s are expected to have higher values than the others, implying they store more information than the other moments. Hence, these can be used to discriminate between lenses and non-lenses and, by extension, used to identify the former by a few numbers, as opposed to thousands of numbers (the total pixels in an image). The dependence of strong lenses on the $q$-moments can be seen from the following figure:
 
 <figure class="figure">
   <iframe class="paper" src="/assets/images/research/q_moment_picker.html" title="The dependence of Altieri's lens on individual Zernike moments" height="430" loading="lazy"></iframe>
   <figcaption>Left: magnitude of each Zernike moment. Right: Altieri's lens rebuilt from the chosen $q$-moments.</figcaption>
 </figure>
 
-[Read my MSc thesis for more information.](https://dx.doi.org/10.14288/1.0457012)
+Hopefully, these features will perform their job as well as the computationally complex models used these days. This idea has shown immense promise, but it is still under development. [Read my MSc thesis for more information.](https://dx.doi.org/10.14288/1.0457012)
 
 ## Spectroscopic follow-up of lenses {#follow-up}
 
