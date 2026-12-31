@@ -14,7 +14,7 @@ I search for strong gravitational lenses in *Euclid* images to understand the di
   <div>
     <h2>Strong gravitational lensing</h2>
     <p>One or two sentences.</p>
-    <p><a href="/research/strong-lensing/">Read more</a></p>
+    <p><a href="/research/strong lensing/">Read more</a></p>
   </div>
 </section>
 
