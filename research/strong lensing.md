@@ -2,6 +2,7 @@
 layout: default
 title: Strong gravitational lensing
 permalink: /research/strong-lensing/
+math: true
 ---
 
 [Research](/research/)
