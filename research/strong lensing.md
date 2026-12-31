@@ -10,7 +10,7 @@ permalink: /research/strong-lensing/
 
 Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes strong gravitational lensing. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images.
 
-<figure>
+<figure class="figure">
   <img src="/assets/images/research/lensing_real_960.gif" alt="A simulated example of strong gravitational lensing">
   <figcaption>A schematic of strong gravitational lensing showing the formation of an Einstein ring.</figcaption>
 </figure>
@@ -33,8 +33,9 @@ I am a co-author on this work. [Read the UBC Science article](https://science.ub
 
 Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogonal polynomials. They are defined on a unit circle ($x^2+y^2\leq 1$)and consist of two indices *p* and *q*. I'm trying to extract important features from *Euclid* VIS images of strong lenses.
 
-<figure>
-  <img src="/assets/images/research/polynomials.png" alt="Zernike polynomials from p=0 to 5">
+<figure class="figure">
+  <img class="light-only" src="/assets/images/research/polynomials-light.webp" alt="Zernike polynomials from p=0 to p=5">
+  <img class="dark-only" src="/assets/images/research/polynomials-dark.webp" alt="Zernike polynomials from p=0 to p=5">
   <figcaption>Zernike polynomials from <em>p</em>=0 to <em>p</em>=5.</figcaption>
 </figure>
 
