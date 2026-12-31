@@ -293,3 +293,68 @@ mjx-container[display="true"] {
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+/* Figures in a corner, with the text wrapping around them */
+.figure.right {
+  float: right;
+  width: 400px;
+  margin: 8px 0 20px 32px;
+}
+
+.figure.left {
+  float: left;
+  width: 400px;
+  margin: 8px 32px 20px 0;
+}
+
+h2 {
+  clear: both;
+}
+
+/* Several panels in one figure */
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.panels.three {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.panels.main {
+  grid-template-columns: 2fr 1fr;
+}
+
+.panels.main figure:first-child {
+  grid-row: span 2;
+}
+
+.panels figure {
+  margin: 0;
+}
+
+.panels .wide {
+  grid-column: 1 / -1;
+}
+
+.panels img {
+  width: 100%;
+}
+
+.panels figcaption {
+  margin-top: 4px;
+}
+
+/* On phones: everything full width, one below the other */
+@media (max-width: 700px) {
+  .figure.right, .figure.left {
+    float: none;
+    width: auto;
+    margin: 32px 0;
+  }
+
+  .panels, .panels.three, .panels.main {
+    grid-template-columns: 1fr;
+  }
+}
