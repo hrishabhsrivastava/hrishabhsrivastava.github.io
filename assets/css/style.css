@@ -358,3 +358,9 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Interactive plots */
+.figure iframe {
+  width: 100%;
+  border: 0;
+}
