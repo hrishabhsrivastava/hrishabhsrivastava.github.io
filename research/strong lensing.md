@@ -31,14 +31,14 @@ I am a co-author on this work. [Read the UBC Science article](https://science.ub
 
 ## Zernike polynomials {#zernikepol}
 
-Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogonal polynomials. They are defined on a unit circle ($x^2+y^2\leq 1$)and consist of two indices. I'm trying to extract important features from *Euclid* VIS images of strong lenses.
+Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogonal polynomials. They are defined on a unit circle ($x^2+y^2\leq 1$)and consist of two indices *p* and *q*. I'm trying to extract important features from *Euclid* VIS images of strong lenses.
 
 <figure>
   <img src="/assets/images/research/polynomials.png" alt="Zernike polynomials from p=0 to 5">
   <figcaption>Zernike polynomials from <em>p</em>=0 to <em>p</em>=5.</figcaption>
 </figure>
 
-I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses.
+I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. Some of these features store more information than the non-lenses
 
 [Read my MSc thesis for more details.](https://dx.doi.org/10.14288/1.0457012)
 
