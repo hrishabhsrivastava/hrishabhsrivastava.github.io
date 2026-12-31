@@ -13,8 +13,7 @@ math: true
   <img src="/assets/images/research/lensing_real_960.gif" alt="A simulated example of strong gravitational lensing">
   <figcaption>A schematic of strong gravitational lensing showing the formation of an Einstein ring.</figcaption>
 </figure>
-
-Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes strong gravitational lensing. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images.
+Gravitational lensing is the bending of light from a distant object as it passes by a massive celestial body (like a galaxy, star, or a black hole) on its way to Earth. When the foreground galaxy is massive enough and closely aligned with the background source, it causes strong gravitational lensing. This regime produces highly visible distortions, wrapping the background light into distinct arcs or complete rings, or even splitting it into multiple images. n contrast, weak gravitational lensing occurs when the alignment is less precise. Instead of dramatic arcs, weak lensing only slightly distorts the shapes of background galaxies, a subtle effect that  cannot be seen in individual images and must be detected statistically across large samples.
 
 ## Euclid Data Release 1 {#euclid-dr1}
 
@@ -46,7 +45,7 @@ Zernike polynomials (ZPs) are a complete set of two-dimensional complex orthogon
 </figure>
 I am using Zernike polynomials to extract features from *Euclid* VIS images to train a neural network-based model to distinguish lenses from non-lenses. The idea is to decompose an image into different Zernike polynomials
 $$
-I = \Sum_{p=0}^{p_{\rm max}}\Sum_{q=0}^{q_{\rm max}} a^q_p {\rm ZP}^q_p = a_0^0 {\rm ZP}_0^0 + a^{-1}_1 {\rm ZP}^{-1}_1 + a^1_1 {\rm ZP}^1_1 + ...
+I = \Sigma_{p=0}^{p_{\rm max}}\Sigma_{q=0}^{q_{\rm max}} a^q_p {\rm ZP}^q_p = a_0^0 {\rm ZP}_0^0 + a^{-1}_1 {\rm ZP}^{-1}_1 + a^1_1 {\rm ZP}^1_1 + ...
 $$
 . Some of these features store more information than the non-lenses
 
