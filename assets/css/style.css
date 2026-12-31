@@ -242,3 +242,54 @@ p a, li a {
   color: var(--page);
   text-decoration: none;
 }
+
+/* Figures: never wider than the text */
+.figure {
+  margin: 32px 0;
+  text-align: center;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+.figure.medium img {
+  width: 640px;
+}
+
+.figure.small img {
+  width: 420px;
+}
+
+.figure figcaption {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--grey);
+}
+
+/* White backgrounds: see-through in light mode, a light panel in dark mode */
+.paper {
+  mix-blend-mode: multiply;
+}
+
+[data-theme="dark"] .paper {
+  mix-blend-mode: normal;
+  background: #fbfaf7;
+  border-radius: 6px;
+}
+
+/* Two versions of one figure: each mode shows its own */
+.dark-only, [data-theme="dark"] .light-only {
+  display: none;
+}
+
+[data-theme="dark"] .dark-only {
+  display: inline;
+}
+
+/* Long equations scroll sideways on phones */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
