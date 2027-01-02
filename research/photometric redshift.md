@@ -33,8 +33,13 @@ It ranges between $0$ and $\infty$. Time and distance are intertwined on cosmolo
   <figcaption>The spectrum of the star Vega ($\alpha$-Lyr) at three different redshifts. (Credit: ogrisel.github.io)</figcaption>
 </figure>
 
-A single source emits light across a range of wavelengths, producing what is known as a spectrum. A plot of the intensity of this light against its wavelength ($\lambda$) reveals an astonishing amount of information about the source. It would be hard to overstate how informative a tool it is in astronomy.
+A single source emits light across a range of wavelengths, producing what is known as a **spectrum**. A plot of the intensity of this light against its wavelength ($\lambda$) reveals an astonishing amount of information about the source. It would be hard to overstate how informative a tool it is in astronomy.
 
-A spectrum has several important features. The first is the continuum, which describes the underlying, smoothly varying intensity of light across wavelengths. Superimposed on this continuum are two other important features: absorption lines and emission lines. The former appear as dips in the continuum, where light at certain wavelengths is diminished, while the latter appear as peaks, where light at particular wavelengths is enhanced.
+A spectrum has several important features. The first is the **continuum**, which describes the underlying, smoothly varying intensity of light across wavelengths. Superimposed on this continuum are two other important features: **absorption lines** and **emission lines**. The former appear as dips in the continuum, where light at certain wavelengths is diminished, while the latter appear as peaks, where light at particular wavelengths is enhanced.
 
 These spectral lines are a direct window into the atomic and molecular composition, as well as the physical conditions, of the source. Atoms and molecules can occupy only certain discrete energy levels. When an atom or molecule absorbs a photon with precisely the right energy, it transitions to a higher energy state. Conversely, when it transitions to a lower energy state, it can release the excess energy as a photon. The energy difference between the two states determines the wavelength of this emitted or absorbed light. Since every atom and molecule has its own characteristic set of energy levels, these transitions produce a distinctive pattern of spectral lines. By identifying these patterns, astronomers can determine what a source is made of and learn about the physical processes taking place within it.
+
+<figure class="figure right">
+  <img src="/assets/images/research/galactic_redshift.png" alt=" 2d spectrum of a galaxy at different redshift">
+  <figcaption>Comparison of galactic spectra at different redshifts. (Credit: UIowa Physics and Astronomy)</figcaption>
+</figure>
