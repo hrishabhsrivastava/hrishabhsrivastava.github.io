@@ -390,3 +390,9 @@ h2 {
     white-space: nowrap;
   }
 }
+
+/* Videos */
+.figure video {
+  max-width: 100%;
+  height: auto;
+}
