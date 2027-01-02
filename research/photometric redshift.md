@@ -44,4 +44,15 @@ These spectral lines are a direct window into the atomic and molecular compositi
   <figcaption>Comparison of galactic spectra at different redshifts. (Credit: UIowa Physics and Astronomy)</figcaption>
 </figure>
 
-The absolute wavelengths of absorption and emission features of molecules are well known. So the observed position (wavelength) of these features can be used to determine the cosmological redshift of the source. Since it is obtained from a spectrum, it is also called the **spectroscopic redshift** of the source.
+The absolute wavelengths of absorption and emission features of molecules are well known. So the observed position (wavelength) of these features can be used to determine the cosmological redshift of the source. Since it is obtained from a spectrum, it is also called the **spectroscopic redshift** of the source. It is considered the absolute ground-truth redshift of that specific source.
+
+## Photometric redshift
+
+Obtaining the spectra is an expensive task. The telescope needs to be pointed at the source for a long time to do so. It thus becomes infeasible and cost-inefficient to obtain spectroscopic redshifts, so we seek cost-effective alternatives. The idea is to estimate *z* using the brightness of the source in a few broadband filters. It has historically been done using multiple different methods:
+
+- Direct Shift Measurement by [Baum(1962)](https://ui.adsabs.harvard.edu/abs/1962IAUS...15..390B/abstract)
+- Color-Color Diagrams by [Koo(1985)](https://doi.org/10.1086/113748)
+- Template Fitting by [Loh & Spillar (1986)](https://doi.org/10.1086/164062)
+- Machine Learning
+
+[You can read about these methods in detail here](https://ned.ipac.caltech.edu/level5/Glossary/Essay_photredshifts.html). Machine learning is a new approach for training a model using a few broadband photometry measurements. 
