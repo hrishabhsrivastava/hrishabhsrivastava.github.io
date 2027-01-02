@@ -43,3 +43,5 @@ These spectral lines are a direct window into the atomic and molecular compositi
   <img src="/assets/images/research/galactic_redshift.png" alt=" 2d spectrum of a galaxy at different redshift">
   <figcaption>Comparison of galactic spectra at different redshifts. (Credit: UIowa Physics and Astronomy)</figcaption>
 </figure>
+
+The absolute wavelengths of absorption and emission features of molecules are well known. So the observed position (wavelength) of these features can be used to determine the cosmological redshift of the source. Since it is obtained from a spectrum, it is also called the **spectroscopic redshift** of the source.
