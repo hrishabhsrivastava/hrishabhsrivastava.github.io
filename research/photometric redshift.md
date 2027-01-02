@@ -55,4 +55,17 @@ Obtaining the spectra is an expensive task. The telescope needs to be pointed at
 - Template Fitting by [Loh & Spillar (1986)](https://doi.org/10.1086/164062)
 - Machine Learning
 
-[You can read about these methods in detail here](https://ned.ipac.caltech.edu/level5/Glossary/Essay_photredshifts.html). Machine learning is a new approach for training a model using a few broadband photometry measurements to obtain their *photometric* redshifts.
+[You can read about these methods in detail here](https://ned.ipac.caltech.edu/level5/Glossary/Essay_photredshifts.html). Machine learning is a new approach for training a model using a few broadband photometry measurements to obtain their *photometric* redshifts. This research uses neural networks for the same.
+
+### Multitask network
+
+Deep neural networks have become increasingly prevalent across a wide range of fields, from image classification and pattern recognition to data mining and predictive modelling. Astronomy is no exception, with neural networks finding applications in everything from identifying galaxies to estimating their physical properties.
+
+A conventional neural network typically consists of an input layer, several hidden layers and an output layer, each containing multiple interconnected nodes (or neurons). Information flows through these layers, with the network learning to identify patterns and relationships in the input data. In our work, we employ a specialised architecture known as a **multitask neural network**. Unlike a conventional network with a single output, a multitask network is designed to predict multiple quantities simultaneously, using two or more output branches that share the same underlying layers.
+
+Our network takes broadband photometric data as its input and produces two outputs: the photometric redshift, which is our primary quantity of interest, and the corresponding narrowband photometric data. By training the network to learn both outputs simultaneously, we encourage it to capture features in the input data that are useful for more than one task. We find that this approach performs better than a conventional deep neural network trained solely to predict photometric redshifts.
+
+<figure class="figure">
+  <img class="paper" src="/assets/images/research/MTL network (1).png" alt=" Layout of our multitask neural network">
+  <figcaption>Multitask neural network used in this research</figcaption>
+</figure>
