@@ -2,6 +2,7 @@
 layout: default
 title: Photometric redshifts
 permalink: /research/photometric-redshifts/
+math: true
 ---
 
 [Research](/research/)
