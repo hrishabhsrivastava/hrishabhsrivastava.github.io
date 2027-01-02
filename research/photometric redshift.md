@@ -37,6 +37,8 @@ A single source emits light across a range of wavelengths, producing what is kno
 
 A spectrum has several important features. The first is the **continuum**, which describes the underlying, smoothly varying intensity of light across wavelengths. Superimposed on this continuum are two other important features: **absorption lines** and **emission lines**. The former appear as dips in the continuum, where light at certain wavelengths is diminished, while the latter appear as peaks, where light at particular wavelengths is enhanced.
 
+<div style="clear: both"></div>
+
 <figure class="figure right">
   <img src="/assets/images/research/galactic_redshift.png" alt=" 2d spectrum of a galaxy at different redshift">
   <figcaption>Comparison of galactic spectra at different redshifts. (Credit: UIowa Physics and Astronomy)</figcaption>
