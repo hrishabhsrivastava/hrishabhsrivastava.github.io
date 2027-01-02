@@ -1,1 +1,5 @@
 title: Hrishabh Srivastava
+description: Hrishabh Srivastava is a PhD student in Astronomy at the University of British Columbia, searching for strong gravitational lenses in Euclid images.
+url: https://hrishabhsrivastava.github.io
+plugins:
+  - jekyll-sitemap
