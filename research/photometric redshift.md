@@ -69,3 +69,5 @@ Our network takes broadband photometric data as its input and produces two outpu
   <img class="paper" src="/assets/images/research/MTL network (1).png" alt=" Layout of our multitask neural network">
   <figcaption>Multitask neural network used in this research</figcaption>
 </figure>
+
+[Read my MITACS research report for more details (PDF).](/assets/MITACS_Project_Report__DL_in_Photometry (2).pdf){:target="_blank"}
