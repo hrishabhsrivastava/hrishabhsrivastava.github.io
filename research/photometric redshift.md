@@ -37,12 +37,12 @@ A single source emits light across a range of wavelengths, producing what is kno
 
 A spectrum has several important features. The first is the **continuum**, which describes the underlying, smoothly varying intensity of light across wavelengths. Superimposed on this continuum are two other important features: **absorption lines** and **emission lines**. The former appear as dips in the continuum, where light at certain wavelengths is diminished, while the latter appear as peaks, where light at particular wavelengths is enhanced.
 
-These spectral lines are a direct window into the atomic and molecular composition, as well as the physical conditions, of the source. Atoms and molecules can occupy only certain discrete energy levels. When an atom or molecule absorbs a photon with precisely the right energy, it transitions to a higher energy state. Conversely, when it transitions to a lower energy state, it can release the excess energy as a photon. The energy difference between the two states determines the wavelength of this emitted or absorbed light. Since every atom and molecule has its own characteristic set of energy levels, these transitions produce a distinctive pattern of spectral lines. By identifying these patterns, astronomers can determine what a source is made of and learn about the physical processes taking place within it.
-
 <figure class="figure right">
   <img src="/assets/images/research/galactic_redshift.png" alt=" 2d spectrum of a galaxy at different redshift">
   <figcaption>Comparison of galactic spectra at different redshifts. (Credit: UIowa Physics and Astronomy)</figcaption>
 </figure>
+
+These spectral lines are a direct window into the atomic and molecular composition, as well as the physical conditions, of the source. Atoms and molecules can occupy only certain discrete energy levels. When an atom or molecule absorbs a photon with precisely the right energy, it transitions to a higher energy state. Conversely, when it transitions to a lower energy state, it can release the excess energy as a photon. The energy difference between the two states determines the wavelength of this emitted or absorbed light. Since every atom and molecule has its own characteristic set of energy levels, these transitions produce a distinctive pattern of spectral lines. By identifying these patterns, astronomers can determine what a source is made of and learn about the physical processes taking place within it.
 
 The absolute wavelengths of absorption and emission features of molecules are well known. So the observed position (wavelength) of these features can be used to determine the cosmological redshift of the source. Since it is obtained from a spectrum, it is also called the **spectroscopic redshift** of the source. It is considered the absolute ground-truth redshift of that specific source.
 
@@ -55,4 +55,4 @@ Obtaining the spectra is an expensive task. The telescope needs to be pointed at
 - Template Fitting by [Loh & Spillar (1986)](https://doi.org/10.1086/164062)
 - Machine Learning
 
-[You can read about these methods in detail here](https://ned.ipac.caltech.edu/level5/Glossary/Essay_photredshifts.html). Machine learning is a new approach for training a model using a few broadband photometry measurements. 
+[You can read about these methods in detail here](https://ned.ipac.caltech.edu/level5/Glossary/Essay_photredshifts.html). Machine learning is a new approach for training a model using a few broadband photometry measurements to obtain their *photometric* redshifts.
